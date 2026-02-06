@@ -2,7 +2,7 @@
 A repository with multiple FL Studio scripts
 
 ## Note Count
-A simple script that can count the selected notes and show total notes
+A simple script that can count the selected notes and show total notes. It's useful for the spammy song like FNF Dave and Bambi
 
 ### Usage
 1. Rename `NoteCount.py` to `NoteCount.pyscript`
